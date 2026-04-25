@@ -1,0 +1,14 @@
+transformers==4.47.0
+datasets
+peft
+bitsandbytes
+trl
+codecarbon
+accelerate
+evaluate
+sentencepiece
+protobuf
+torch
+pandas
+matplotlib
+tabulate
